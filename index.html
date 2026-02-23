@@ -1,0 +1,352 @@
+<!-- 
+  Premium One Physiotherapy Center
+  Bilingual Website (AR/EN)
+  File: index.html
+-->
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium One Physiotherapy Center - Expert physiotherapy services in New Cairo. Book your appointment today.">
+    <meta name="keywords" content="physiotherapy, physical therapy, New Cairo, rehabilitation, acupuncture, manual therapy">
+    
+    <!-- SEO: Dynamic meta tags will be updated by JS -->
+    <title id="page-title">Premium One Physiotherapy Center</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Inter:wght@400;500;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+    
+    <!-- Schema.org JSON-LD for LocalBusiness -->
+    <script type="application/ld+json" id="schema-data">
+    {
+        "@context": "https://schema.org",
+        "@type": "Physiotherapy",
+        "name": "Premium One Physiotherapy Center",
+        "image": "assets/img/logo.png",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "M1-20, Agora Mall, El Nasr, Misr Club Road",
+            "addressLocality": "New Cairo",
+            "addressRegion": "Cairo",
+            "addressCountry": "EG"
+        },
+        "telephone": "+201016518688",
+        "url": "https://premiumone-physiotherapy.com",
+        "sameAs": [
+            "https://www.instagram.com/premiumonephysiotherapy/",
+            "https://www.facebook.com/Premiumone.physiotherapy/"
+        ],
+        "openingHours": "Mo-Sa 10:00-22:00"
+    }
+    </script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header__container">
+            <div class="header__logo">
+                <h1 class="logo__text">Premium One</h1>
+                <span class="logo__sub" data-i18n="logo_sub">Physiotherapy Center</span>
+            </div>
+            
+            <nav class="header__nav">
+                <button class="lang-toggle" id="lang-toggle" aria-label="Toggle Language">
+                    <span class="lang-toggle__text">العربية</span>
+                    <i class="fas fa-globe"></i>
+                </button>
+                <a href="tel:01016518688" class="btn btn--outline btn--sm header__call">
+                    <i class="fas fa-phone"></i>
+                    <span data-i18n="call_now">Call Now</span>
+                </a>
+                <a href="https://wa.me/201016518688?text=Hi%20Premium%20One%2C%20I%20want%20to%20book%20a%20physiotherapy%20appointment" 
+                   class="btn btn--primary btn--sm header__cta" target="_blank">
+                    <i class="fab fa-whatsapp"></i>
+                    <span data-i18n="book_now">Book Now</span>
+                </a>
+            </nav>
+            
+            <button class="mobile-menu-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <button class="mobile-menu__close" id="mobile-close">
+            <i class="fas fa-times"></i>
+        </button>
+        <div class="mobile-menu__content">
+            <a href="#services" class="mobile-menu__link" data-i18n="nav_services">Services</a>
+            <a href="#doctors" class="mobile-menu__link" data-i18n="nav_doctors">Our Doctors</a>
+            <a href="#reviews" class="mobile-menu__link" data-i18n="nav_reviews">Reviews</a>
+            <a href="#contact" class="mobile-menu__link" data-i18n="nav_contact">Contact</a>
+            <hr>
+            <a href="tel:01016518688" class="btn btn--outline btn--block">
+                <i class="fas fa-phone"></i> <span data-i18n="call_now">Call Now</span>
+            </a>
+            <a href="https://wa.me/201016518688?text=Hi%20Premium%20One%2C%20I%20want%20to%20book%20a%20physiotherapy%20appointment" 
+               class="btn btn--primary btn--block" target="_blank">
+                <i class="fab fa-whatsapp"></i> <span data-i18n="book_now">Book Now</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- HERO SECTION -->
+<section class="hero" id="home">
+    <div class="container">
+        <div class="hero__content">
+            <h1 class="hero__title" data-i18n="hero_title">Premium Care for Your Recovery</h1>
+            <p class="hero__subtitle" data-i18n="hero_subtitle">
+                Expert physiotherapy services tailored to your needs. Advanced techniques, personalized care, lasting results.
+            </p>
+            <div class="hero__actions">
+                <a href="https://wa.me/201016518688?text=Hi%20Premium%20One%2C%20I%20want%20to%20book%20a%20physiotherapy%20appointment" 
+                   class="btn btn--primary btn--lg" target="_blank">
+                    <i class="fab fa-whatsapp"></i>
+                    <span data-i18n="book_whatsapp">Book via WhatsApp</span>
+                </a>
+                <a href="tel:01016518688" class="btn btn--secondary btn--lg">
+                    <i class="fas fa-phone"></i>
+                    <span data-i18n="call_us">Call Us</span>
+                </a>
+            </div>
+
+            <div class="hero__image">
+                <img src="assets/img/hero.jpg" alt="Premium One Clinic">
+            </div>
+        </div>
+    </div>
+    <div class="hero__decoration"></div>
+</section>
+
+    <!-- TRUST STRIP -->
+    <section class="trust-strip">
+        <div class="container">
+            <div class="trust-grid">
+                <div class="trust-item">
+                    <div class="trust-item__icon">
+                        <i class="fas fa-clipboard-list"></i>
+                    </div>
+                    <h3 data-i18n="trust_plan">Personalized Plan</h3>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-item__icon">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <h3 data-i18n="trust_team">Specialized Team</h3>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-item__icon">
+                        <i class="fas fa-microscope"></i>
+                    </div>
+                    <h3 data-i18n="trust_modern">Modern Techniques</h3>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-item__icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3 data-i18n="trust_follow">Continuous Follow-up</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="services_tag">Our Services</span>
+                <h2 class="section-title" data-i18n="services_title">Comprehensive Physiotherapy Care</h2>
+            </div>
+            <div class="services__grid" id="services-grid">
+                <!-- Services injected via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- DOCTORS SECTION -->
+<section class="doctors" id="doctors">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag" data-i18n="doctors_tag">Expert Team</span>
+            <h2 class="section-title" data-i18n="doctors_title">Our Specialists</h2>
+        </div>
+        <div class="doctors__grid" id="doctors-grid">
+    <!-- Doctors injected via JS -->
+            
+
+        </div>
+    </div>
+</section>
+
+    <!-- REVIEWS SECTION -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="reviews_tag">Testimonials</span>
+                <h2 class="section-title" data-i18n="reviews_title">What Our Patients Say</h2>
+            </div>
+            
+            <!-- Google Reviews Widget -->
+<div class="reviews__widget-container" id="reviews-widget">
+    <script defer async src='https://cdn.trustindex.io/loader.js?a92004e6541255937e46cd35913'></script>
+</div>
+            
+            <div class="reviews__cta">
+                <a href="https://maps.app.goo.gl/EswVjkD3pNk2T2mG9" target="_blank" class="btn btn--outline btn--lg">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span data-i18n="view_google">View on Google Maps</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOCATION & CONTACT -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact__grid">
+                <div class="contact__info">
+                    <div class="section-header section-header--left">
+                        <span class="section-tag" data-i18n="contact_tag">Visit Us</span>
+                        <h2 class="section-title" data-i18n="contact_title">Get in Touch</h2>
+                    </div>
+                    
+                    <div class="contact__details">
+                        <div class="contact-item">
+                            <div class="contact-item__icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-item__content">
+                                <h4 data-i18n="address_label">Address</h4>
+                                <p data-i18n="address_value">Next To Banque, M1-20, Agora Mall, El Nasr, Misr Club Road (New Cairo / El Tagamoa)</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-item__icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-item__content">
+                                <h4 data-i18n="phone_label">Phone</h4>
+                                <a href="tel:01016518688">0101 651 8688</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-item__icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="contact-item__content">
+                                <h4 data-i18n="whatsapp_label">WhatsApp</h4>
+                                <a href="https://wa.me/201016518688?text=Hi%20Premium%20One%2C%20I%20want%20to%20book%20a%20physiotherapy%20appointment" target="_blank">0101 651 8688</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact__actions">
+    <a href="https://wa.me/201016518688?text=Hi%20Premium%20One%2C%20I%20want%20to%20book%20a%20physiotherapy%20appointment" 
+       class="btn btn--primary btn--lg" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+        <span data-i18n="book_appointment">Book Appointment</span>
+    </a>
+    <a href="tel:01016518688" class="btn btn--secondary btn--lg">
+        <i class="fas fa-phone"></i>
+        <span data-i18n="call_now">Call Now</span>
+    </a>
+</div>
+
+<div class="accessibility-card">
+    <h3 class="accessibility-card__title" data-i18n="accessibility_title">Accessibility</h3>
+
+    <ul class="accessibility-list">
+        <li>
+            <i class="fas fa-check-circle" aria-hidden="true"></i>
+            <span data-i18n="accessibility_parking">Wheelchair-accessible car park</span>
+        </li>
+        <li>
+            <i class="fas fa-check-circle" aria-hidden="true"></i>
+            <span data-i18n="accessibility_entrance">Wheelchair-accessible entrance</span>
+        </li>
+        <li>
+            <i class="fas fa-check-circle" aria-hidden="true"></i>
+            <span data-i18n="accessibility_seating">Wheelchair-accessible seating</span>
+        </li>
+        <li>
+            <i class="fas fa-check-circle" aria-hidden="true"></i>
+            <span data-i18n="accessibility_toilet">Wheelchair-accessible toilet</span>
+        </li>
+    </ul>
+</div>
+
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/premiumonephysiotherapy/" target="_blank" class="social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.facebook.com/Premiumone.physiotherapy/" target="_blank" class="social-link" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://maps.app.goo.gl/EswVjkD3pNk2T2mG9" target="_blank" class="social-link" aria-label="Google Maps">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="contact__map">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3454.1234567890123!2d31.1234567890123!3d30.1234567890123!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzDCsDA3JzI0LjQiTiAzMcKwMDcnMjQuNCJF!5e0!3m2!1sen!2seg!4v1234567890123!5m2!1sen!2seg"
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Premium One Location">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <h3>Premium One</h3>
+                    <p data-i18n="footer_tagline">Your health, our priority</p>
+                </div>
+                <div class="footer__links">
+                    <a href="#services" data-i18n="nav_services">Services</a>
+                    <a href="#doctors" data-i18n="nav_doctors">Doctors</a>
+                    <a href="#reviews" data-i18n="nav_reviews">Reviews</a>
+                    <a href="#contact" data-i18n="nav_contact">Contact</a>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2024 Premium One Physiotherapy Center. <span data-i18n="rights">All rights reserved</span>.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/201016518688?text=Hi%20Premium%20One%2C%20I%20want%20to%20book%20a%20physiotherapy%20appointment" 
+       class="float-whatsapp" 
+       target="_blank" 
+       aria-label="Book via WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
